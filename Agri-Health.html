@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Agri-Health Care</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Sail&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css" />
+        <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+
+        <link rel="stylesheet" href="style_agri_.css">
+        <script src="Agri_js_.js"></script>
+
+    </head>
+    <body>
+        
+        <style>
+                .sign-in{
+                    border: 2px;
+                    border-style: solid;
+                    border-color: green;
+                    border-radius: 50px;
+                    background-color: rgb(3, 82, 3);
+                    margin-left: 1300px;
+                    scale: 1.5;
+                    width: 49px;
+                    height: 20px;
+                    color:aliceblue;
+                    font-size: 12px;
+                    text-align: center;
+                    align-content: center;
+                    cursor: pointer;
+                }
+
+                .Logo{
+                    display: flexfd ;
+                    font-size: 18px;
+                    scale: 1.25;
+                    color: rgb(6, 69, 6);
+                    margin-right: 3000px;
+
+                }
+
+                .sail-regular {
+                    font-family: "Sail", system-ui;
+                    font-weight: 400;
+                    font-style: normal;
+                }
+
+                #motto{
+                    color: rgb(6, 69, 6);
+                    text-align: center;
+                    margin-top: 100px;
+                    font-size: 25px;
+                    font-family: "sail";
+                    scale: 2;
+                    
+                }
+
+                #init{
+                    text-align: center;
+                    margin-top: 65px;
+                }
+
+                #Agriculture{
+                    margin-left: 790px;
+                    margin-top: -295px;
+                }
+
+                #quick-links{
+                    display: flex;
+                    gap: 40px;
+                    justify-content: center;
+                
+                }
+
+            </style>
+
+       <div id="Header">
+            
+            <div class="Logo">
+                AgriHealthAssist
+            </div>
+
+            <div id="quick-links">
+                <a href="" style="color: black;">Human health</a>
+                <a href="" style="color: black;">Agriculture</a>
+                <a href="" style="color: black;">How it works</a>
+                <a href="" style="color: black;">About</a>
+            </div>
+
+           <div class="sign-in">
+                <a>Sign in</a>
+            </div>
+
+       </div>
+
+       <div id="motto">
+           <b> care for the people and the plants<br style="text-align: center;"> that feed them.</b>
+       </div>
+
+        <div id="init">
+                choose where to begin
+        </div>
+
+        <div id="middle-section" style="display: flex; gap: 40px; justify-content: center; margin: 5%;">
+            <form action="human_health.html" method="get" target="_blank"><button id="humans" style="background-color: aquamarine; border-radius: 50%;  width: 300px; height: 300px;">Human health<br><p style="justify-content: center; font-size: small; margin: 10%;">Understand symptoms and when to see a clinician</p></button></form>
+            <form action="Agriculture.html" method="get" target="_blank"><button style="background-color: rgb(96, 239, 56); border-radius: 50%; width: 300px; height: 300px;">Agriculture</button></form>
+        </div>
+    </body>
+</html>  

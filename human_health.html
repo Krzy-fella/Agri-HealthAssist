@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Human Health</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Sail&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css" />
+        <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+
+        <link rel="stylesheet" href="humans_style.css">
+        <script src="Agri_js_.js" defer></script>
+    </head>
+    <body>
+                <div id="questions">
+
+            <p id="title"><u>Please Answer These Questions</u></p>
+
+            <form id="1">
+                <!-- <label for="Q1">what plant or crop are you growing?</label><br> -->
+                How old are you?:<br><input type="text" id="Q1" name="Q1" required><br><br>
+            </form>
+            <form id="2">
+                What is your birth gender?:<br><input type="text" id="Q2" name="Q2" required><br><br>
+            </form>
+            <form id="3">
+                what is your height (in cm)?:<br><input type="text" id="Q3" name="Q3"><br><br>
+            </form>
+            <form id="4">
+                What is your weight (in kg)?:<br><input type="text" id="Q4" name="Q4"><br><br>
+            </form>
+            <form id="5">
+                Are you pregnant or likely to be pregnant?:<br><input type="radio" id="Q5" name="Q5" required>
+                <label for="Q5">yes</label><br>
+                <input type="radio" id="Q5b" name="Q5" required>
+                <label for="Q5">no</label><br><br>
+            </form>
+            <form id="6">
+               What is the main health problem you are experiencing? And what other symptoms are you having?:<br><input type="text" id="Q6" name="Q6" required><br><input type="text" id="Q7" name="Q7" required><br><br>
+            </form>
+            <form id="7">
+               When did the syptoms first begin?:<br><input type="date" id="Q8" name="Q8"><br><br>
+            </form>
+            <form id="8">
+                Did the symptoms appear suddenly or gradually?:<br><input type="radio" name="Q9" id="Q9" required>
+                <label for="Q9">Suddenly</label><br>
+                <input type="radio" name="Q9" id="Q9b" required>
+                <label for="Q9b">Gradually</label><br><br>
+            </form>
+            <form id="9">
+                Do you have any allergies or genetic conditions?:<br><input type="radio" id="9" name="Q9" required><label for="Q9">yes and they are</label> <input type="text" required><br>
+                <input type="radio" name="Q9">
+                <label for="Q9">no</label>
+                <br><br>
+            </form>
+            <form id="10">
+                Are symptoms worsening, improving or unchanged:<br><input type="radio" id="10" name="10" value="Worsening" required>
+                <label for="10">Worsening</label><br>
+                <input type="radio" id="10" name="10" value="Improving" required>
+                <label for="10">Improving</label><br>
+                <input type="radio" id="10" name="10" value="Unchanged" required>
+                <label for="10">Unchanged</label><br><br>
+            </form>
+            <form id="11">
+                Are you currently taking any medications or supplements?:<br><input type="radio" id="11" name="11" value="yes" required>
+                <label for="11">yes and they are</label> <input type="text" required><br>
+                <input type="radio" id="11b" name="11" value="no" required>
+                <label for="11b">no</label><br><br>
+            </form>
+            <form>
+                Do you feel any pain or discomfort?:<br><input type="radio" id="12" name="12" value="yes" required>
+                <label for="12">yes</label>
+                <input type="radio" id="12b" name="12" value="no" required>
+                <label for="12b">no</label><br><br>
+                
+                If yes where is the pain felt and how severe is it on a scale of 1-10?:<br><input type="text" id="12c" name="12c"> <input type="number" placeholder="1-10" style="width: 48px;"> <br><br>
+                How would you describe the pain?:<br><input type="radio" name="12a">
+                <label for="12a">Sharp</label><br>
+                <input type="radio" name="12a">
+                <label for="12a">Dull</label><br>
+                <input type="radio" name="12a">
+                <label for="12a">Burning</label><br>
+                <input type="radio" name="12a">
+                <label for="12a">Cramping</label><br><br>
+                What makes your symptoms worse?:<br><input type="radio" name="12c">
+                <label for="12c">Moving Around</label><br>
+                <input type="radio" name="12c">
+                <label for="12c">Eating</label><br>
+                <input type="radio" name="12c">
+                <label for="12c">Breathing</label><br><br>
+            </form>
+            <form id="submit" action="/Agri-Health Care/questions_agri.json" method="post">
+                <input id="Submit" type="submit" value="Submit">
+            </form>
+        </div>
+    </body>
+</html>

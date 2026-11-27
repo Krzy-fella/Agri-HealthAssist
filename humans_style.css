@@ -1,0 +1,32 @@
+body{
+    background-color: darkslategray;
+}
+
+#questions{
+    display: flex;
+    flex-direction: column;
+    margin: 10px auto;
+    background-color: rgba(90, 225, 237, 0.78); 
+    justify-self: center;
+    border-radius: 25px;
+    width: 50rem;
+    max-width: 100%;
+    backdrop-filter: blur(10px);
+    padding: 1.5rem 2rem;
+}
+#title{
+    font-size: 2rem;
+    text-align: center;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    color: white;
+}
+
+#Submit{
+    border-radius: 25px;
+    width: 30rem;
+    height: 25px;
+    justify-self: center;
+    background: radial-gradient(circle, #4CAF50, #45a049);
+    color: white;
+}

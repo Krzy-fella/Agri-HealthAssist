@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta lang="en">
+        <link rel="stylesheet" href="agriculture_style.css">
+        <title>Agric</title>
+        <script src="Agri_js_.js" defer></script>
+    </head>
+    <body>
+        <div id="questions">
+
+            <p id="title"><u>Please Answer These Questions</u></p>
+
+            <form id="1">
+                What crop are you growing?:<br><input type="text" id="Q1" name="Q1" required><br><br>
+            </form>
+            <form id="2">
+                What is the specific variety or cultivar?:<br><input type="text" id="Q2" name="Q2" required><br><br>
+            </form>
+            <form id="3">
+                How old is the plant, or when was it planted?:<br><input type="text" id="Q3" name="Q3" required><br><br>
+            </form>
+            <form id="4">
+                What is the current growth stage of the crop?:<br><input type="text" id="Q4" name="Q4" required><br><br>
+            </form>
+            <form id="5">
+                Was the plant grown from?:<br><input type="radio" id="Q5" name="Q5" value="seed" required>
+                <label for="Q5">Seed</label><br>
+                <input type="radio" id="Q5b" name="Q5" value="tuber" required>
+                <label for="Q5b">Tuber</label><br>
+                <input id="Q5c" name="Q5" type="radio" value="cutting" required>
+                <label for="Q5c">Cutting</label><br>
+                <input id="Q5d" type="radio" value="transplant" name="Q5" required>
+                <label for="Q5d">Transplant</label><br><br>
+            </form>
+            <form id="6">
+                Where do you farm at?, Country and region(optional: town):<br><input type="text" id="Q6" name="Q6" required><br><input type="text" id="Q7" name="Q7" required><br><br>
+            </form>
+            <form id="7">
+                Is the plant grown in a greenhouse or outdoors or indoors?:<br><input type="radio" id="Q8" name="Q8" value="greenhouse" required>
+                <label for="Q8">Greenhouse</label><br>
+                <input type="radio" id="Q8b" name="Q8" value="outdoors" required>
+                <label for="Q8b">Outdoors</label><br>
+                <input type="radio" id="Q8c" name="Q8" value="indoors" required>
+                <label for="Q8c">Indoors</label><br><br>
+            </form>
+            <form id="8">
+                Is the plant directly in the soil, in a pot, or in a seed bed?:<br><input type="text" name="Q9" id="Q9" required><br><br>
+            </form>
+            <form id="9">
+                How much sunlight would you say the plant recieves?:<br><input type="radio" id="9" name="Q9" value="full sun" required>
+                <label for="9">Full Sun</label><br>
+                <input type="radio" id="9b" name="Q9" value="partial shade" required>
+                <label for="9b">Partial Shade</label><br>
+                <input type="radio" id="9c" name="Q9" value="full shade" required>
+                <label for="9c">Full Shade</label><br><br>
+            </form>
+            <form id="10">
+                What have the recent weather conditions been?:<br><input type="radio" id="10" name="10" value="Rainy" required>
+                <label for="10">Rainy</label><br>
+                <input type="radio" id="10" name="10" value="sunny" required>
+                <label for="10">Sunny</label><br>
+                <input type="radio" id="10" name="10" value="cloudy" required>
+                <label for="10">Cloudy</label><br>
+                <input type="radio" id="10" name="10" value="Humid" required>
+                <label for="10">Humid</label><br>
+            </form>
+            <form id="11">
+                Has there been heavy rainfall, flooding or prolonged leaf wetness?:<br><input type="radio" id="11" name="11" value="yes" required>
+                <label for="11">Yes</label><br>
+                <input type="radio" id="11b" name="11" value="no" required>
+                <label for="11b">No</label><br><br>
+            </form>
+            <form id="12">
+                Are the plants closely spaced, with limited air circulation?:<br><input type="radio" id="12" name="12" value="yes" required>
+                <label for="12">Yes</label><br>
+                <input type="radio" id="12" name="12" value="no" required>
+                <label for="12">No</label><br><br>
+            </form>
+            <form id="13">
+                What type of soil is the plant growing in?:<br><input type="text" id="13" name="13" required><br><br>
+            </form>
+            <form id="14">
+                What is the pH level of the soil?:<br><input type="text" id="14" name="14"><br><br>
+            </form>
+            <form id="submit" action="/Agri-Health Care/questions_agri.json" method="post">
+                <input id="Submit" type="submit" value="Submit">
+            </form>
+        </div>
+    </body>
+</html>
