@@ -1,3 +1,6 @@
+
+Note: the only thing i didnt code myself was the agri_logic_.py thank you
+
 # Agri-Health Care: connected submissions
 
 Both questionnaires now send all answers to agri_logic_.py, which calls the
